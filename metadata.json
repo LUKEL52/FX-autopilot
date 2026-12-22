@@ -1,0 +1,6 @@
+{
+  "name": "FX Autopilot",
+  "description": "Auditable AI-assisted Forex research, deterministic risk control, backtesting, and demo-only paper trading platform with explicit human approval for every order.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
